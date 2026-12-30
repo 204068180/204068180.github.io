@@ -1,0 +1,85 @@
+# Butterfly 主题配置（此文件会覆盖主题默认配置）
+# 完整配置说明: https://butterfly.js.org/
+
+# 导航栏菜单
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-heart
+
+# 首页文章封面图（未设置封面时随机使用）
+default_cover:
+  - https://picsum.photos/800/450?random=1
+  - https://picsum.photos/800/450?random=2
+  - https://picsum.photos/800/450?random=3
+
+# 首页横幅（不设置图片时使用主题色渐变，干净美观）
+index_img: ''
+
+# 页脚
+footer:
+  owner:
+    enable: true
+    since: 2026
+
+# 文章页
+post_meta:
+  page:
+    date_type: created # 显示创建时间
+  post:
+    date_type: both # 同时显示创建和更新时间
+    date_format: YYYY-MM-DD
+
+# 代码块
+highlight_copy: true # 代码复制按钮
+highlight_lang: true # 显示语言标签
+
+# 代码高亮主题（浅色 / 深色）
+highlight_theme: light
+
+# 目录
+toc:
+  post: true # 文章页显示目录
+  page: false
+  number: true
+  expand: false
+
+# 打赏/点赞等（先关闭，需要时再开）
+reward:
+  enable: false
+
+# 版权声明
+post_copyright:
+  enable: true
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+# 深色模式（跟随系统）
+darkmode:
+  enable: true
+  button: true
+
+# 图片灯箱（点击放大）
+lightbox: true
+
+# Mermaid 图表（流程图、时序图、甘特图等）
+# 推荐用标签写法:
+#   {% mermaid %}
+#   flowchart TD
+#     A --> B
+#   {% endmermaid %}
+mermaid:
+  enable: true
+  code_write: true # 允许 ```mermaid 代码块写法（需要渲染器支持该语言时才生效）
+  theme:
+    light: default
+    dark: dark
+  open_in_new_tab: true # 图表可在新标签页打开查看
+  zoom_pan: true # 支持缩放和拖拽
+
+
+# 字数统计需要 hexo-wordcount 插件，未安装时自动关闭
+wordcount:
+  enable: false
