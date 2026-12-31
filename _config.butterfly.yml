@@ -16,7 +16,11 @@ default_cover:
   - https://picsum.photos/800/450?random=3
 
 # 首页横幅（不设置图片时使用主题色渐变，干净美观）
-index_img: ''
+index_img: /img/top.jpg
+
+avatar:
+  img: /img/avatar.png
+  effect: true # 頭像會一直轉圈
 
 # 页脚
 footer:
